@@ -1,3 +1,3 @@
 [Download the Latest Version](https://github.com/AyyKamp/hdt-mhs-plugin/releases/latest)
 
-![](docs/installation.gif)
+![](https://github.com/AyyKamp/hdt-mhs-plugin/blob/master/docs/installation.gif)
